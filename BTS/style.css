@@ -1,0 +1,121 @@
+/* إعدادات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); /* خلفية ليلية متدرجة */
+    color: white;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* شريط التنقل (Navbar) */
+nav {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); /* تأثير الزجاج الضبابي */
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav .logo img {
+    height: 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #bbb;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #bb86fc; /* لون بنفسجي فاتح */
+    text-shadow: 0 0 10px #bb86fc;
+}
+
+/* العنوان الرئيسي */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=2070') center/cover;
+    background-blend-mode: overlay;
+    background-color: rgba(0,0,0,0.6);
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+    background: linear-gradient(to right, #fff, #bb86fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* بطاقات الأعضاء */
+.member {
+    max-width: 900px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* تأثير عند تمرير الماوس على المربع */
+.member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(187, 134, 252, 0.2);
+    border-color: #bb86fc;
+}
+
+.member img {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-right: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.member h2 {
+    color: #bb86fc;
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.member p {
+    color: #ddd;
+    font-size: 1.1rem;
+}
+
+/* لجعل التصميم مناسباً للجوال */
+@media (max-width: 768px) {
+    .member {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    .member img {
+        margin-right: 0;
+        margin-bottom: 20px;
+        width: 100%;
+        max-width: 250px;
+    }
+    nav ul {
+        display: none; /* يمكن إخفاء القائمة في الجوال أو تحويلها لزر */
+    }
+}
